@@ -1,0 +1,12 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+__MACOSX/
+.ipynb_checkpoints/
+
+# Secrets / local config
+.env
+
+# Local data and large binaries
+data/
+*.pbix
